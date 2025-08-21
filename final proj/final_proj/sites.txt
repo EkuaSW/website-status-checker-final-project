@@ -1,0 +1,50 @@
+http://vulnweb.com/
+http://testhtml5.vulnweb.com - nginx, Python, Flask, CouchDB
+http://testphp.vulnweb.com - Apache, PHP, MySQL
+http://testasp.vulnweb.com - IIS, ASP, Microsoft SQL Server
+http://testaspnet.vulnweb.com - IIS, ASP.NET, Microsoft SQL Server
+https://doc.rust-lang.org/book/ch01-01-installation.html
+https://youtube.com
+https://www.blogger.com
+https://wordpress.org
+https://apple.com
+https://cloudflare.com
+https://google.com
+https://linkedin.com
+https://microsoft.com
+https://hello.com
+https://abe33494.com
+https://whatsapp.com
+https://wame.com
+https://sites.google.com
+https://github.com
+https://myspace.com
+https://nytimes.com
+https://line.me
+https://medium.com
+https://ok.ru
+https://tools.google.com
+https://x.com
+https://w3.org
+https://cpanel.net
+https://linktr.ee
+https://amazon.com
+https://latimes.com
+https://discord.com
+https://office.com
+https://time.com
+https://news.yahoo.com
+https://spotify.com
+https://un.org 
+https://huffpost.com
+https://dan.com
+https://uol.com.br
+https://dailymotion.com
+https://news.google.com
+https://mmmm.com
+https://aaaaa.com
+https://lol,com
+https://cool.com
+https://omg.com
+https://yaaay.com
+https://nooooo.com
